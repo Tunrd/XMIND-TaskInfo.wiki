@@ -1,7 +1,8 @@
-<p align="center;" style="margin:0 auto;">
+<p align="center">
 <h2>Welcome to the XMind's Task Info Wiki!</h2>
 <br>
-<img src="https://sanet.pics/storage-3/0617/iZrOZBsNrkSEHAVWZW09DW4xlUV0LIu4.png">
+<img src="https://github.com/Tunrd/XMIND-TaskInfo/blob/master/pictures/XMIND%208.jpg">
+<br>
 <br>
 <p>In this wiki you will learn how to form a task info for your XMind project.</p>
 
