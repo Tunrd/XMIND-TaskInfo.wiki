@@ -1,5 +1,5 @@
-## Summary
-Here you will learn information about the component Progress.
+## Summary- Progress
+Here you will learn information about the component **_Progress_**.
 
 The **_Progress_** component is used for controling the task progress in time.
 
@@ -21,6 +21,18 @@ Alternatively to select the progress state you can drag the slider bellow the pr
 ![](https://github.com/Tunrd/XMIND-TaskInfo/blob/master/pictures/Progress%20Drag.jpg)
 
 
+***
+
+## Summary- Checkpoint
+
+
+Here you will learn information about the component **_Checkpoint_**.
+
+When is enabled the **_Checkpoint_** component shows Progress information in the [Gantt Chart](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Show-Gantt-Chart) view.
+
+Enabled(**bellow**)
+
+![](https://github.com/Tunrd/XMIND-TaskInfo/blob/master/pictures/CheckBoxEnb.jpg)
 
 ## Reference
 To look at the other parameters:
@@ -28,5 +40,4 @@ To look at the other parameters:
 * Assigned To
 * Priority
 * Duration
-* Check Point
 * Predecessors
