@@ -31,9 +31,11 @@ and the result is
 ## Reference
 To look at the other parameters:
 
-* Priority
-* Start
-* Duration
-* End
-* Progress & Check Point
-* Predecessors
+* [Assigned To](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Assigned-to)
+* [Priority](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Priority)
+* [Start](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Start)
+* [Duration](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Duration)
+* [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
+* [Progress & Checkpoint](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Progress-&-Checkpoint)
+* [Predecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
+* [Clear Task Info](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Clear-Task-Info)
