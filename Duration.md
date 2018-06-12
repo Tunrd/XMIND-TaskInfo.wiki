@@ -17,9 +17,9 @@ If you want to set the duration manully:
 ## Reference
 To look at the other parameters:
 
-* Priority
-* Start
-* End
-* Progress
-* Check Point
-* Predecessors
+* [Assigned To](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Assigned-to)
+* [Priority](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Priority)
+* [Start](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Start)
+* [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
+* [Progress & Checkpoint](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Progress-&-Checkpoint)
+* [Predecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
