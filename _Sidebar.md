@@ -10,3 +10,6 @@
 * [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
 * [Progress & Checkpoint](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Progress-&-Checkpoint)
 * [Predrecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
+
+***
+*[Show Gantt Chart](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Show-Gantt-Chart)
