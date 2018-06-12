@@ -36,8 +36,6 @@ For example, task A has a dependency relation with task B. Let's do that as foll
 
 ![](https://github.com/Tunrd/XMIND-TaskInfo/blob/master/pictures/Predecessor%20Finish.jpg)
 
-5. To see the other effect of the **_Predrecessors_** click [here](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Show-Gantt-Chart).
-
 ## Reference
 To look at the other parameters:
 
@@ -46,5 +44,4 @@ To look at the other parameters:
 * Start
 * Duration
 * End
-* Progress
-* Check Point
+* Progress & Check Point
