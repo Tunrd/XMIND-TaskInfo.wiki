@@ -16,10 +16,10 @@ To assign a person who is responsible for the selected task:
 ![](https://github.com/Tunrd/XMIND-TaskInfo/blob/master/Assigned%20to.png)
 
 To look at the other parameters:
-* Priority
-* Start
-* Duration
-* End
-* Progress
-* Check Point
-* Predecessors
+
+* [Priority](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Priority)
+* [Start](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Start)
+* [Duration](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Duration)
+* [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
+* [Progress & Checkpoint](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Progress-&-Checkpoint)
+* [Predecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
