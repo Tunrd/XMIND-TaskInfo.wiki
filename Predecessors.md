@@ -5,7 +5,7 @@ The **_Predecessors_** component is used for adding a predecessor to the selecte
 
 
 ## In Advance
-In order to continue ahead you first need a created topic, if you haven't done that yet click here.
+In order to continue ahead you first need a created topic, if you haven't done that yet click [here](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Create-a-Task-Info).
 
 ## Steps
 
@@ -39,9 +39,9 @@ For example, task A has a dependency relation with task B. Let's do that as foll
 ## Reference
 To look at the other parameters:
 
-* Assign to
-* Priority
-* Start
-* Duration
-* End
-* Progress & Check Point
+* [Assigned To](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Assigned-to)
+* [Priority](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Priority)
+* [Start](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Start)
+* [Duration](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Duration)
+* [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
+* [Progress & Checkpoint](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Progress-&-Checkpoint)
