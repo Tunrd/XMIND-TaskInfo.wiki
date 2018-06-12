@@ -24,6 +24,7 @@ After the execution of the steps above the result looks like this:
 ![](https://github.com/Tunrd/XMIND-TaskInfo/blob/master/pictures/TaskInfo%20panel.jpg)
 
 That panel is shown on the left of the right side-bar and contains 8 parameters:
+* Name- name of the selected task
 * Assigned to
 * Priority
 * Start
