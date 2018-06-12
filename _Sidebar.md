@@ -12,5 +12,5 @@
 * [Predrecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
 
 ***
-
+* [Clear Task Info](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Clear-Task-Info)
 * [Show Gantt Chart](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Show-Gantt-Chart)
