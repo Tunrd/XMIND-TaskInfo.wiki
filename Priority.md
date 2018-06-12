@@ -17,10 +17,9 @@ To select proper priority level for the task:
 ## Reference
 To look at the other parameters:
 
-* Priority
-* Start
-* Duration
-* End
-* Progress
-* Check Point
-* Predecessors
+* [Assigned To](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Assigned-to)
+* [Start](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Start)
+* [Duration](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Duration)
+* [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
+* [Progress & Checkpoint](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Progress-&-Checkpoint)
+* [Predecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
