@@ -4,7 +4,7 @@ Here you will learn information about the component **_Progress_**.
 The **_Progress_** component is used for controling the task progress in time.
 
 ## In Advance
-In order to continue ahead you first need a created topic, if you haven't done that yet click here.
+In order to continue ahead you first need a created topic, if you haven't done that yet click [here](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Create-a-Task-Info).
 
 ## Steps
 1. Click on the **_Progress_** drop-down.
@@ -37,7 +37,10 @@ Enabled(**bellow**)
 ## Reference
 To look at the other parameters:
 
-* Assigned To
-* Priority
-* Duration
-* Predecessors
+
+* [Assigned To](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Assigned-to)
+* [Priority](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Priority)
+* [Start](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Start)
+* [Duration](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Duration)
+* [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
+* [Predecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
