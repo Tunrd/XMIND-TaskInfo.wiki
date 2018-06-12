@@ -13,4 +13,4 @@
 
 ***
 
-*[Show Gantt Chart](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Show-Gantt-Chart)
+[Show Gantt Chart](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Show-Gantt-Chart)
