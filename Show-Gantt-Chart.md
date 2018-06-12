@@ -26,3 +26,14 @@ and the result is
 2. In the bottom right corner click on the Timeline drop-down to choose the timeline scale you want (**as shown in the image bellow**).
 
 ![](https://github.com/Tunrd/XMIND-TaskInfo/blob/master/pictures/GanttChartTime.jpg)
+
+
+## Reference
+To look at the other parameters:
+
+* Priority
+* Start
+* Duration
+* End
+* Progress & Check Point
+* Predecessors
