@@ -24,13 +24,12 @@ After the execution of the steps above the result looks like this:
 ![](https://github.com/Tunrd/XMIND-TaskInfo/blob/master/pictures/TaskInfo%20panel.jpg)
 
 That panel is shown on the left of the right side-bar and contains 8 parameters:
-* Task- name of the selected task
-* Assigned to
-* Priority
-* Start
-* Duration
-* End
-* Progress
-* Check Point
-* Predecessors
+* [Assigned To](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Assigned-to)
+* [Priority](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Priority)
+* [Start](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Start)
+* [Duration](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Duration)
+* [End](https://github.com/Tunrd/XMIND-TaskInfo/wiki/End)
+* [Progress & Checkpoint](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Progress-&-Checkpoint)
+* [Predecessors](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Predecessors)
+* [Clear Task Info](https://github.com/Tunrd/XMIND-TaskInfo/wiki/Clear-Task-Info)
 
